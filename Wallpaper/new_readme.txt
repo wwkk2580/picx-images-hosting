@@ -6,11 +6,11 @@
 https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=en-US
 ````
 
- ![](https://s.cn.bing.net/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg)
+ ![](https://s.cn.bing.net/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg)
 
 <p align='center' >
     <small>
-        最近一次爬取时间 - 2026-12-22 15:27:01
+        最近一次爬取时间 - 2026-12-23 14:59:38
     </small>
     <br>
     <hr>
